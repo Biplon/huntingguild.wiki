@@ -1,0 +1,43 @@
+1. Create new hunting ground
+/hgcreate name world
+
+2. Set general options
+2.1 Set player have there own inventory or not
+/hgowninv huntingroundname true ore false
+
+2.2 Set groupe size
+/hgcreateg huntingroundname size
+
+2.3 Set group lives
+/hgeditgrouplive huntingroundname lives
+
+3. Set commands for hunting ground
+3.1 Commands at start
+/hgeditcommands huntingroundname equip command
+
+3.2 Commands after win
+/hgeditcommands huntingroundname win command
+
+3.3 Commands after lose
+/hgeditcommands huntingroundname lose command
+
+4. Set player re/spawn
+/hgsetpsp huntingroundname x y z 
+
+5. Set monster spawns 
+/hgsetmsp huntingroundname x y z 
+
+6. Create wave
+/hgsetwave huntingroundname starttimer autostart 
+
+7. Add Mobs to wave(waveid is wave number and spawnpointids can you get from /hgsetmsp huntingroundname)
+/hgsetwavemo huntingroundname waveid spawnpointid mobname amout
+
+8. Save hunting ground
+/hgsave huntingroundname
+
+9. Change hunting ground from build to live mode
+/hgmode huntingroundname
+
+10. Test your new hunting ground
+/hgjoin for join over menu or direct with /hgjoin huntingroundname
