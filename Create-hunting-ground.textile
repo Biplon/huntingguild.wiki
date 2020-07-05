@@ -1,3 +1,5 @@
+GUI for create and edit will be add later.
+
 1. Create new hunting ground
 /hgcreate name world
 
