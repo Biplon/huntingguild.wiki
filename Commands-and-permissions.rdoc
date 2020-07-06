@@ -2,68 +2,62 @@ commands:
   hgeditgrouplive:
     description: change/get groupe live
     usage: /hgeditgrouplive <huntingroundname> [lives]
-    perm: hg.hgeditgrouplive
+    perm: hg.hgbuilder
   hgeditcommands:
     description: add/remove hunting ground commands. Playervariable in Command %player%. Commands without /
     usage: /hgeditcommands <huntingroundname> <win/lose/equip> [command] [remove]
-    perm: hg.hgeditcommands
+    perm: hg.hgbuilder
   hgcreate:
     description: create a new hunting ground
     usage: /hgcreate <huntingroundname> <world>
-    perm: hg.hgcreate
+    perm: hg.hgbuilder
   hgowninv:
     description: set player own inventory for huntingground
     usage: /hgowninv <huntingroundname> <true/false>
-    perm: hg.hgowninv
+    perm: hg.hgbuilder
   hgsetmsp:
     description: add/remove Spawnpoint for Mobs
     usage: /hgsetmsp <huntingroundname> <x> <y> <z> [remove]
-    perm: hg.hgsetmsp
+    perm: hg.hgbuilder
   hgsetpsp:
     description: add/remove Spawnpoint for Player
     usage: /hgsetpsp <huntingroundname> <x> <y> <z> [remove]
-    perm: hg.hgsetpsp
+    perm: hg.hgbuilder
   hgsetwave:
     description: add/remove wave for Mobs
     usage: /hgsetwave <huntingroundname> <starttimer> <autostart> [remove]
-    perm: hg.hgsetwave
+    perm: hg.hgbuilder
   hgsetwavemo:
     description: add/remove Mobs for wave
     usage: /hgsetwavemo <huntingroundname> <waveid> <spawnpointname> <mobname> <amout> [remove]
-    perm: hg.hgsetwavemo
+    perm: hg.hgbuilder
   hgcreateg:
     description: add group for hunting ground
     usage: /hgcreateg <huntingroundname> <size>
-    perm: hg.hgcreateg
+    perm: hg.hgbuilder
   hgsave:
     description: save hunting ground
     usage: /hgsave <huntingroundname>
-    perm: hg.hgsave
+    perm: hg.hgbuilder
   hgmode:
     description: change the hunting ground mode (live/build)
     usage: /hgmode <huntingroundname>
-    perm: hg.hgmode
-  hgstartwave:
-    description: start wave
+    perm: hg.hgbuilder
+  hgstartwave: 
+    description: start wave (only over console command)
     usage: /hgstartwave <huntingroundname>
-    perm: hg.hgstartwave
-  hgstart:
-    description: start hg
-    usage: /hgstart <huntingroundname>
-    perm: hg.hgstart
   hgjoin:
     description: join hg
     usage: /hgjoin <huntingroundname>
-    perm: hg.hgjoin
+    perm: hg.hgplayer
   hgleave:
     description: leave hg
     usage: /hgleave <huntingroundname>
-    perm: hg.hgleave
+    perm: hg.hgplayer
   hgplready:
     description: set player ready for hg
     usage: /hgplready <huntingroundname>
-    perm: hg.hgplready
+    perm: hg.hgplayer
   hgchangerespawn:
     description: change the player respawnpoint in the hunting ground on runtime (only over console command)
     usage: /hgplready <huntingroundname> <playerspawnpointid>
-    perm: hg.hgchangerespawn
