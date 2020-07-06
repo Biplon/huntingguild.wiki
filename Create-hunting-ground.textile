@@ -1,45 +1,47 @@
 GUI for create and edit will be add later.
 
 1. Create new hunting ground
-/hgcreate name world
+Example: /hgcreate testhg world
 
 2. Set general options
 2.1 Set player have there own inventory or not
-/hgowninv huntingroundname true ore false
+Example: /hgowninv testhg true
 
 2.2 Set groupe size
-/hgcreateg huntingroundname size
+Example: /hgcreateg testhg 2
 
 2.3 Set group lives
-/hgeditgrouplive huntingroundname lives
+Example: /hgeditgrouplive testhg 2
 
-3. Set commands for hunting ground
-3.1 Commands at start
-/hgeditcommands huntingroundname equip command
+3. Set commands for hunting ground.(Write commands without "/")
+3.1 Commands at start 
+Example: /hgeditcommands testhg equip give %player% iron_shovel 1
 
 3.2 Commands after win
-/hgeditcommands huntingroundname win command
+Example: /hgeditcommands testhg win give %player% gold_block 4
 
 3.3 Commands after lose
-/hgeditcommands huntingroundname lose command
+Example: /hgeditcommands testhg lose give %player% beetroot 1
 
 4. Set player re/spawn
-/hgsetpsp huntingroundname x y z 
+Example: /hgsetpsp testhg 0 64 0 
 
 5. Set monster spawns 
-/hgsetmsp huntingroundname x y z 
+Example: /hgsetmsp testhg 5 64 5 
+Example: /hgsetmsp testhg 8 64 8 
 
 6. Create wave
-/hgsetwave huntingroundname starttimer autostart 
+Example: /hgsetwave testhg 5 true
 
 7. Add Mobs to wave(waveid is wave number and spawnpointids can you get from /hgsetmsp huntingroundname)
-/hgsetwavemo huntingroundname waveid spawnpointid mobname amout
+Example: /hgsetwavemo testhg 0 0  zombie 5
+Example: /hgsetwavemo testhg 0 1  zombie 5
 
 8. Save hunting ground
-/hgsave huntingroundname
+Example: /hgsave testhg 
 
 9. Change hunting ground from build to live mode
-/hgmode huntingroundname
+Example: /hgmode testhg 
 
 10. Test your new hunting ground
-/hgjoin for join over menu or direct with /hgjoin huntingroundname
+Example: /hgjoin for join over menu or direct with /hgjoin huntingroundname
