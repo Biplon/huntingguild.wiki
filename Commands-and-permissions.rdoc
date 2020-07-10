@@ -33,7 +33,7 @@ commands:
     perm: hg.hgbuilder
   hgcreateg:
     description: add group for hunting ground
-    usage: /hgcreateg <huntingroundname> <size>
+    usage: /hgcreateg <huntingroundname> <size> <minsize>
     perm: hg.hgbuilder
   hgsave:
     description: save hunting ground
