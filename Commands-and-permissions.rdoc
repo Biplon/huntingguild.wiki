@@ -1,6 +1,6 @@
 commands:
   hgeditgrouplive:
-    description: change/get groupe live
+    description: change/get groupe live(If 0 group does not lose if the player dies)
     usage: /hgeditgrouplive <huntingroundname> [lives]
     perm: hg.hgbuilder
   hgeditcommands:
