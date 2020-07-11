@@ -61,3 +61,6 @@ commands:
   hgchangerespawn:
     description: change the player respawnpoint in the hunting ground on runtime (only over console command)
     usage: /hgplready <huntingroundname> <playerspawnpointid>
+  hgsetvisitsperhour:
+    description: set visits per hour
+    usage: /hgsetvisits <huntingroundname> <count>
