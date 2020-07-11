@@ -1,7 +1,7 @@
 commands:
   hgeditgrouplive:
     description: change/get groupe live(If 0 group does not lose if the player dies)
-    usage: /hgeditgrouplive <huntingroundname> (<lives> <leavebydeath>)
+    usage: /hgeditgrouplive <huntingroundname> [<lives> <leavebydeath>]
     perm: hg.hgbuilder
   hgeditcommands:
     description: add/remove hunting ground commands. Playervariable in Command %player%. Commands without /
