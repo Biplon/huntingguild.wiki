@@ -5,4 +5,4 @@
 **[Create hunting ground](https://github.com/Biplon/huntingguild/wiki/Create-hunting-ground)<br/>**
 ### Files:<br/>
 **[Default config file](https://github.com/Biplon/huntingguild/wiki/Default-config-file)<br/>**
-**[Default huntingground file](https://github.com/Biplon/huntingguild/wiki/Default-huntingground-file)<br/>**
+**[Example huntingground file](https://github.com/Biplon/huntingguild/wiki/Default-huntingground-file)<br/>**
