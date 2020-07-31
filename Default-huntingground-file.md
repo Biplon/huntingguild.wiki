@@ -20,26 +20,31 @@ commands:
     '0': 'lose give %player% iron_shovel 2 '
 spawnpoints:
   '0':
-    coords: -7206,65,1110
+    coords: -156,80,-222
   '1':
-    coords: -7208,65,1131
+    coords: -136,80,-216
 playerspawnpoints:
   '0':
-    coords: -7180,64,1134
+    coords: -140,76,-200
 waves:
   '0':
     cooldown: 0.0
     autostart: true
     monster:
       '0':
-        name: zombie
+        name: skelett
         amount: 1
         spawnpoint: 0
       '1':
         name: zombie
-        amount: 2
+        amount: 10
         spawnpoint: 1
   '1':
     cooldown: 5.0
     autostart: true
+    monster:
+      '0':
+        name: zombie
+        amount: 1
+        spawnpoint: 0
 </pre>
